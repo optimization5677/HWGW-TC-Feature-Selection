@@ -1,9 +1,9 @@
-# HWGW-TC-Feature-Selection
+# HWGWO-Feature-Selection
 Implementation code of the Hybrid Approach through Whale Grey Wolf Optimizer with Trigonometric and Chaotic Dynamics for Feature Selection and Intrusion Detection
 
 This repository contains the source code for the algorithm proposed in the paper:
 
-**A Hybrid Approach through Whale Grey Wolf Optimizer with Trigonometric and Chaotic Dynamics for Feature Selection and Intrusion Detection**
+**Enhancing Feature Selection and Intrusion Detection with a Hybrid Whale-Grey Wolf Optimizer**
 
 ## Features
 - Hybrid WOA–GWO framework
